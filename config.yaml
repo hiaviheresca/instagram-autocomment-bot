@@ -24,4 +24,4 @@ max_post_age_hours: 24
 seen_posts_retention_days: 2
 
 # Set to true to run without actually posting comments (for testing)
-dry_run: true
+dry_run: false
