@@ -6,7 +6,7 @@
 # ============================================================
 
 # How many recent posts to check per account per run
-posts_to_check: 5
+posts_to_check: 1
 
 # Maximum comments to post per account in a single run
 # Prevents burst-commenting if an account posts multiple times at once
@@ -21,7 +21,7 @@ comment_delay:
 max_post_age_hours: 24
 
 # Delete seen_posts records older than this many days (keeps DB clean)
-seen_posts_retention_days: 30
+seen_posts_retention_days: 2
 
 # Set to true to run without actually posting comments (for testing)
 dry_run: false
